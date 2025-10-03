@@ -1,0 +1,16 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(214, 198, 177);
+    margin-top: 50px;
+    font-size: 20px;
+    text-align: center;
+}
+h2{
+    color: rgb(125, 125, 218);
+}
+#result{
+    color: rgb(84, 193, 144);
+    margin-top: 10px;
+    text-align: center;
+    font-size: 50px;
+}

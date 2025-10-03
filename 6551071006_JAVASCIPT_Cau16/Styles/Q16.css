@@ -1,0 +1,15 @@
+body {
+    margin-top :50px;
+    background-color: rgb(108, 228, 228);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    text-align: center;
+    color: rgb(235, 251, 251);
+}
+
+#result {
+    margin-top: 10px;
+    color: azure;
+    font-size: 30px;
+    text-align: center;
+}
